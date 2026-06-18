@@ -1,0 +1,6 @@
+{
+  "name": "The Holocaust: Interactive Digital Textbook",
+  "description": "An immersive, presentation-ready interactive digital textbook on the Holocaust (1933-1945), featuring state-of-the-art interactive bento grids, horizontal timelines, data matrices, and media carousels inspired by high-end creative motion layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

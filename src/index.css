@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-extreme: "Syne", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-sans: "Inter", sans-serif;
+  --color-canvas: #111112;
+  --color-accent-crimson: #E63946;
+  --color-accent-gold: #FFB703;
+}
+
+@layer base {
+  body {
+    background-color: #111112;
+    color: #F5F5F7;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    scrollbar-width: none; /* Hide standard Firefox scrollbars */
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body::-webkit-scrollbar {
+    display: none; /* Hide Chrome/Safari scrollbars */
+  }
+
+  /* Custom selection matches serious tone */
+  ::selection {
+    background-color: var(--color-accent-crimson);
+    color: #ffffff;
+  }
+}
+
+/* Custom keyframes for infinite marquee text flows */
+@keyframes continuous-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee-stream {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: continuous-scroll 45s linear infinite;
+}
+
+.animate-marquee-stream-fast {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: continuous-scroll 25s linear infinite;
+}
+
+.animate-marquee-stream-reverse {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: continuous-scroll 45s linear infinite reverse;
+}
+
+/* Hard outlines */
+.text-stroke-white {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.4);
+  color: transparent;
+}
+
+.text-stroke-accent {
+  -webkit-text-stroke: 1.5px var(--color-accent-crimson);
+  color: transparent;
+}
+
+.grid-line-x {
+  height: 0.5px;
+  background-color: rgba(255, 255, 255, 0.15);
+  width: 100%;
+}
+
+.grid-line-y {
+  width: 0.5px;
+  background-color: rgba(255, 255, 255, 0.15);
+  height: 100%;
+}
+
+/* Custom glow effects */
+.glow-accent {
+  box-shadow: 0 0 30px rgba(230, 57, 70, 0.15);
+}
+
+.glow-amber {
+  box-shadow: 0 0 30px rgba(255, 183, 3, 0.1);
+}
+
+/* Smooth lock transitions */
+.transition-clip {
+  transition: clip-path 1.2s cubic-bezier(0.85, 0, 0.15, 1);
+}
